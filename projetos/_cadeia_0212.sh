@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Cadeia de 02/12: termina o tubarão, renderiza e termina o dedo enrugado. Log em projetos/_cadeia_0212.log
 cd /home/user/juroqueeverdade-videos/projetos
-V=../videos
+V=/home/user/juroqueeverdade-videos/videos
 fin() { # dir slug titulo total thumbframe thumbtext
   cd "$1"; n=$(ls frames | wc -l); echo "[$2] quadros $n/$4"
   for r in $(seq 1 3); do [ "$n" -ge "$4" ] && break; RESUME=1 node render.mjs frames "0-$(($4-1))" > r_resume.log 2>&1; n=$(ls frames | wc -l); done

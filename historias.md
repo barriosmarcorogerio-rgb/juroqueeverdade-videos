@@ -14,8 +14,8 @@ A4. ✅ PRODUZIDO 27/11 (fila) — 🐙 O polvo tem 3 corações, sangue azul e 
 A5. 💡 Dá pra conversar com luzes de Natal? (pisca-pisca + código Morse; inspirado em séries de mistério dos anos 80) ✅
 A6. ✅ PRODUZIDO 27/11 (fila) — 🦴 E se você caísse num buraco negro? ("espaguetificação") ✅
 A7. 🧟 E se um apocalipse zumbi começasse hoje — quanto tempo a energia elétrica duraria? (usinas sem gente: horas a dias) ⚠️ conferir números
-A8. 🖐️ Por que o dedo enruga na água? (é o sistema nervoso, não a água entrando — melhora a pegada) ✅
-A9. 🦈 O tubarão-da-groenlândia pode viver mais de 270 anos. ✅
+A8. 🖐️ Por que o dedo enruga na água? (é o sistema nervoso, não a água entrando — melhora a pegada) ✅ PRODUZIDO 02/12
+A9. 🦈 O tubarão-da-groenlândia pode viver mais de 270 anos. ✅ PRODUZIDO 02/12
 A10. 🎮 E se a vida fosse um jogo de "batatinha frita 1-2-3" com sensores? (reação humana ~0,25 s; inspirado em série de jogos mortais, sem violência) ⚠️ conferir
 A11. 🧊 O homem que caiu de 10 km sem paraquedas e sobreviveu (Vesna Vulović, 1972 — recorde Guinness) ✅
 A12. 🌋 E se o Yellowstone explodisse? ✅ conferir cenários do USGS
