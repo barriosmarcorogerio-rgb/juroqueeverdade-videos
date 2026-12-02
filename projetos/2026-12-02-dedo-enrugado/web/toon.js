@@ -3502,14 +3502,15 @@ const label = (g, t, x, y, sz = 60, col = KH) => { g.fillStyle = col; g.font = `
 export const fxHand = (p, o = {}) => { const g = p.g; panelBG(g); const sw = 1 + (o.swell || 0) * 0.08; handDraw(g, 300, 560, 1.05 * sw, o);
   if (o.raisin) { g.save(); g.translate(500, 300); g.scale(o.raisin, o.raisin); g.fillStyle = '#6a3a5a'; g.strokeStyle = KH; g.lineWidth = 8; g.beginPath(); g.ellipse(0, 0, 70, 56, 0.3, 0, 7); g.fill(); g.stroke();
     g.strokeStyle = 'rgba(30,10,30,.6)'; g.lineWidth = 5; for (let k = 0; k < 4; k++) { g.beginPath(); g.moveTo(-50 + k * 25, -30); g.quadraticCurveTo(-40 + k * 25, 0, -50 + k * 25, 35); g.stroke(); } g.restore(); }
-  if (o.clock) { const k = o.clock; g.save(); g.translate(110, 280); g.fillStyle = '#fff'; g.strokeStyle = KH; g.lineWidth = 8; g.beginPath(); g.arc(0, 0, 70, 0, 7); g.fill(); g.stroke();
+  if (o.clock) { const k = o.clock; g.save(); g.translate(90, 250); g.fillStyle = '#fff'; g.strokeStyle = KH; g.lineWidth = 8; g.beginPath(); g.arc(0, 0, 70, 0, 7); g.fill(); g.stroke();
     g.fillStyle = 'rgba(74,176,240,.5)'; g.beginPath(); g.moveTo(0, 0); g.arc(0, 0, 62, -Math.PI / 2, -Math.PI / 2 + 6.28 * k * 0.0833 * 5 / 5 * 1); g.fill();
-    g.lineWidth = 7; g.beginPath(); g.moveTo(0, 0); const a = -Math.PI / 2 + 6.28 * k * 0.4167; g.lineTo(Math.cos(a) * 52, Math.sin(a) * 52); g.stroke(); g.restore(); label(g, '5 min', 110, 400, 48); }
+    g.lineWidth = 7; g.beginPath(); g.moveTo(0, 0); const a = -Math.PI / 2 + 6.28 * k * 0.4167; g.lineTo(Math.cos(a) * 52, Math.sin(a) * 52); g.stroke(); g.restore(); label(g, '5 min', 90, 365, 42); }
   if (o.x) bigX(g, o.x); };
 /** dois pacientes de 1935: nervo bom (enruga) x nervo machucado (liso). show 0..1 (aparece), hl = 1 destaca o da direita */
 export const fxTwoHands = (p, o = {}) => { const g = p.g; panelBG(g); label(g, '1935', 300, 260, 96, '#2a4aa8');
   if (o.show) { g.globalAlpha = Math.min(1, o.show); handDraw(g, 150, 620, 0.62, { w: 1, xray: o.xray, vk: 0.4 }); handDraw(g, 450, 620, 0.62, { w: 0, xray: o.xray, cut: o.cut, vk: 1 }); g.globalAlpha = 1;
-    label(g, 'NERVO OK', 150, 860, 40, '#2a7a3a'); if (o.cut) label(g, 'NERVO MACHUCADO', 450, 860, 36, '#c8302f'); }
+    if (o.xray) label(g, 'NERVO OK', 150, 870, 36, '#2a7a3a'); if (o.cut) { label(g, 'NERVO', 450, 836, 32, '#c8302f'); label(g, 'MACHUCADO', 450, 870, 32, '#c8302f'); }
+    if (o.ask) { label(g, '?', 450, 420, 120, '#e8302f'); label(g, '!', 150, 420, 120, '#2a7a3a'); } }
   if (o.hl) { g.strokeStyle = '#ffb02a'; g.lineWidth = 12; g.setLineDash([24, 16]); g.beginPath(); g.roundRect(310, 330, 280, 560, 30); g.stroke(); g.setLineDash([]); } };
 /** cérebro → medula → braço → dedo, com sinal correndo. k 0..1 (aceso), pulse 0..1 */
 export const fxNerve = (p, o = {}) => { const g = p.g; panelBG(g, 120, 940); const k = o.k || 0;

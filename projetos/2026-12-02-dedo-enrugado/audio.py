@@ -1,7 +1,7 @@
 """Stems for "O polvo tem 3 corações": music.wav + sfx.wav (no mixing here; mix.py does the level lock)."""
 import numpy as np, subprocess, wave
 SR = 48000
-DUR = 1778 / 30
+DUR = 1795 / 30
 N = int(DUR * SR)
 rng = np.random.default_rng(7)
 def load_voice():
@@ -73,7 +73,7 @@ def section(t0, t1, gain=1.0):
                 th = tb + h * beat / 2; m = mel[k % len(mel)]; k += 1
                 if th < t1 and m: place(music, pluck(midi(m), 0.3, 0.95), th, 0.13 * gain); place(music, pluck(midi(ch[(k) % 3] + 12), 0.2, 0.9), th, 0.05 * gain)
         bar += 1; tt += beat * 4
-section(0.0, 41.4); section(41.6, 52.9, 0.7); section(53.0, DUR, 1.1)
+section(0.0, 14.1); section(14.3, 36.8, 0.85); section(37.0, DUR, 1.0)
 # ---------------- sfx ----------------
 sfx = np.zeros(N, np.float32)
 def noise(d): return rng.standard_normal(int(d * SR)).astype(np.float32)
@@ -176,16 +176,13 @@ def blub(d=0.35):
     return (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 12) * 0.6).astype(np.float32)
 def beat2(): return thunk(70, 0.25)
 def clickS(): return hp_fast(noise(0.03), 2500) * np.exp(-np.arange(int(0.03 * SR)) / SR * 120)
-for k in list(range(0, 60, 22)) + list(range(349, 560, 22)) + list(range(705, 745, 22)) + list(range(1687, 1778, 22)): place(sfx, beat2(), F(k), 0.35); place(sfx, beat2(), F(k + 6), 0.25)
-for k in range(5, 1778, 53): place(sfx, blub(), F(k), 0.15)
-for k in range(118, 210, 14): place(sfx, clickS(), F(k), 0.5)
-place(sfx, whoosh(0.5), F(220), 0.3); place(sfx, ting(), F(310), 0.3); place(sfx, ting(), F(432), 0.3); place(sfx, ting(), F(506), 0.3)
-place(sfx, whoosh(0.8), F(570), 0.5); place(sfx, sting(), F(624), 0.4); place(sfx, thunk(60, 0.5), F(670), 0.6)
-place(sfx, ting(), F(765), 0.3); place(sfx, ting(), F(810), 0.45); place(sfx, whoosh(0.5), F(910), 0.3)
-for k in range(985, 1020, 6): place(sfx, ting(), F(k), 0.08)
-place(sfx, laugh(0.7), F(1190), 0.2); place(sfx, sting(), F(1248), 0.6); place(sfx, rumble(1.5), F(1250), 0.5)
-place(sfx, whoosh(0.4), F(1338), 0.5); place(sfx, snap(), F(1430), 0.7); place(sfx, whoosh(0.6), F(1442), 0.4)
-place(sfx, splash(0.3), F(1490), 0.4); place(sfx, thunk(90, 0.4), F(1555), 0.7); place(sfx, ting(), F(1600), 0.3)
+place(sfx, splash(1.0), F(114), 0.5); place(sfx, splash(0.6), F(150), 0.3); place(sfx, ting(), F(245), 0.35)
+place(sfx, thunk(70, 0.4), F(424), 0.7); place(sfx, sting(), F(424), 0.35); place(sfx, ting(), F(464), 0.3); place(sfx, ting(), F(520), 0.3)
+place(sfx, snap(), F(624), 0.6); place(sfx, ting(), F(639), 0.35); place(sfx, whoosh(0.5), F(717), 0.3); place(sfx, ting(), F(787), 0.45)
+for k in range(849, 885, 6): place(sfx, clickS(), F(k), 0.5)
+place(sfx, whoosh(0.6), F(888), 0.3); place(sfx, stretchS(1.0, 300, 120), F(913), 0.3); place(sfx, stretchS(0.8, 260, 140), F(1001), 0.35); place(sfx, boing(0.5), F(1052), 0.3)
+place(sfx, rumble(1.2), F(1182), 0.35); place(sfx, whoosh(0.6), F(1232), 0.35); place(sfx, ting(), F(1415), 0.45); place(sfx, ting(), F(1494), 0.35)
+place(sfx, boing(0.5), F(1600), 0.3); place(sfx, splash(1.0), F(1690), 0.5)
 def wav(name, x):
     pcm = (np.clip(x, -1, 1) * 32767).astype(np.int16)
     with wave.open(name, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())

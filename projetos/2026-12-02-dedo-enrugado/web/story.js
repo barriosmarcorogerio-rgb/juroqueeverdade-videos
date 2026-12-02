@@ -21,8 +21,8 @@ const CAMS = {
   abre: tipCam(0, 15),
   abre2: [{ f: 16, pos: [PX + 0.2, 1.7, 1.5], look: [PX, 1.65, 0], fov: 40 }, { f: 31, pos: [PX + 0.2, 1.7, 1.4], look: [PX, 1.65, 0], fov: 38 }],
   abre3: [{ f: 32, pos: [PX + 0.8, 1.4, 4.0], look: [PX, 1.2, 0], fov: 46 }, { f: 113, pos: [PX + 0.6, 1.4, 3.4], look: [PX, 1.2, 0], fov: 44 }],
-  tarde: [{ f: 114, pos: [PX + 2.2, 1.5, -25.5], look: [SEA[0], 0.5, SEA[2]], fov: 46 }, { f: 178, pos: [PX + 1.8, 1.4, -26.5], look: [SEA[0], 0.5, SEA[2]], fov: 44 }],
-  saiu: [{ f: 179, pos: [PX + 2.5, 1.3, -24.5], look: [PX + 1, 0.9, -30], fov: 48 }, { f: 206, pos: [PX + 2.3, 1.3, -24.8], look: [PX + 1, 0.9, -29.5], fov: 48 }],
+  tarde: [{ f: 114, pos: [PX + 1.7, 0.9, -29.4], look: [SEA[0], 0.45, SEA[2]], fov: 46 }, { f: 178, pos: [PX + 1.5, 0.9, -29.9], look: [SEA[0], 0.45, SEA[2]], fov: 44 }],
+  saiu: [{ f: 179, pos: [PX + 2.0, 1.2, -26.4], look: [PX + 1, 0.8, -30.5], fov: 48 }, { f: 206, pos: [PX + 1.9, 1.2, -26.6], look: [PX + 1, 0.9, -29.5], fov: 48 }],
   olha: [{ f: 207, pos: [PX + 1.3, 1.6, -26.6], look: [PX + 1, 1.4, -29], fov: 42 }, { f: 238, pos: [PX + 1.3, 1.6, -26.9], look: [PX + 1, 1.4, -29], fov: 40 }],
   passa: pc(239, 283), acha: pc(284, 381), errado: pc(382, 459), em1935: pc(460, 586), nervo: pc(587, 716), sistema: pc(717, 829), minutos: pc(830, 990), murcha: pc(991, 1105),
   proposito: [{ f: 1106, pos: [PX + 0.3, 1.5, 2.6], look: [PX, 1.3, 0], fov: 44 }, { f: 1181, pos: [PX + 0.3, 1.5, 2.3], look: [PX, 1.3, 0], fov: 42 }],
@@ -59,13 +59,13 @@ export const actorsAt = (f, T) => {
     case 'passa': push(PANEL('h2' + (f >= 245 ? q(pop(f, 245), 2) : 0), (p) => T.fxHand(p, { w: 1, raisin: f >= 245 ? q(pop(f, 245), 2) : 0 }))); break;
     case 'acha': case 'errado': { const sw = q(E.smooth(ramp(f, 300, 370)), 1), x = f >= 424 ? q(E.easeOut(ramp(f, 424, 432)), 1) : 0, dr = q((f * 0.04) % 1, 1);
       push(PANEL('h3' + sw + x + dr, (p) => T.fxHand(p, { w: 1, drops: dr, swell: sw, x }))); break; }
-    case 'em1935': push(PANEL('th0', (p) => T.fxTwoHands(p, {}))); break;
-    case 'nervo': { const sh = q(Math.min(1, (f - 587) / 8), 1), ct = f >= 624 ? 1 : 0, hl = f >= 639 ? 1 : 0; push(PANEL('th' + sh + ct + hl, (p) => T.fxTwoHands(p, { show: sh, xray: 1, cut: ct, hl }))); break; }
+    case 'em1935': { const sh = f >= 520 ? q(Math.min(1, (f - 520) / 8), 1) : 0; push(PANEL('th0' + sh, (p) => T.fxTwoHands(p, { show: sh, ask: f >= 545 ? 1 : 0 }))); break; }
+    case 'nervo': { const sh = 1, ct = f >= 624 ? 1 : 0, hl = f >= 639 ? 1 : 0; push(PANEL('th' + sh + ct + hl, (p) => T.fxTwoHands(p, { show: sh, xray: 1, cut: ct, hl }))); break; }
     case 'sistema': { const pu = q((f * 0.025) % 1, 2), k = f >= 787 ? 1 : 0; push(PANEL('nv' + pu + k, (p) => T.fxNerve(p, { pulse: pu, k }))); break; }
     case 'minutos': { const ck = f >= 849 ? q(E.smooth(ramp(f, 849, 885)), 1) : 0, pu = f >= 888 ? q((f * 0.035) % 1, 2) : 0, vk = q(1 - 0.7 * E.smooth(ramp(f, 913, 975)), 1), w = q(E.smooth(ramp(f, 970, 990)) * 0.5, 1);
       push(PANEL('h4' + ck + pu + vk + w, (p) => T.fxHand(p, { xray: 1, clock: ck, pulse: pu, vk, w }))); break; }
     case 'murcha': { const k = q(E.smooth(ramp(f, 1001, 1030)), 1), fo = q(E.smooth(ramp(f, 1052, 1080)), 1); push(PANEL('tp' + k + fo, (p) => T.fxTip(p, { k, fold: fo }))); break; }
-    case 'proposito': push(TON(T, f, ['confused', 'determined'], [['up', 'up', 0, 0], ['temple', 'hip']], TP)); break;
+    case 'proposito': push(TON(T, f, ['confused', 'determined'], [['hip', 'hip', 0, 0], ['temple', 'hip']], TP)); break;
     case 'pneu': { const r = q((f * 0.05) % 6.28, 2), sp = q((f * 0.03) % 1, 1), hl = f >= 1232 ? 1 : 0; push(PANEL('ti' + r + sp + hl, (p) => T.fxTire(p, { rot: r, spray: sp, hl }))); break; }
     case 'experimento': { const a = q(0.55 * ramp(f, 1340, 1440), 2), b = q(ramp(f, 1340, 1410), 2), w = f >= 1415 ? 1 : 0; push(PANEL('mb' + a + b + w, (p) => T.fxMarbles(p, { a, b, win: w }))); break; }
     case 'chuva': { const fl = q((f * 0.03) % 1, 1), ti = f >= 1494 ? q(pop(f, 1494), 2) : 0; push(PANEL('gv' + fl + ti, (p) => T.fxTip(p, { grooves: 1, flow: fl, tire: ti }))); break; }
