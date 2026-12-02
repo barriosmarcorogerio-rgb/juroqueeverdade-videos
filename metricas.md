@@ -119,3 +119,23 @@ Publicado agora: "E se você caísse num BURACO NEGRO?!" — YouTube I0ugDuAOwtI
 - Os 3 Shorts de curiosidade bateram ~1.100 views no 1º dia e depois quase param (formiga: 1.157 → 1.259 no 2º dia). O teto atual é a distribuição inicial do YouTube; para passar dele precisa de retenção maior nos primeiros 3 s.
 - Likes/views caíram de 2,7% (camelos) para 1,5–2,5%; o dragão teve mais likes no Instagram (54) que no YouTube (16) — tema "e se" com bicho fantástico rende mais no Reels.
 - Próximos passos: manter 2 Shorts/dia, testar abertura ainda mais rápida (corte em 1 s) e comparar o buraco negro (boca sincronizada) com os anteriores na próxima rodada.
+
+## 2026-12-02 — publicação + métricas (11h48 BRT)
+O contêiner ficou parado de 28/11 a 02/12 (as rodadas agendadas desses dias não rodaram), então não houve Short novo nesse período.
+
+| Vídeo | Rede | Publicado | Views | Likes | Coment. |
+|---|---|---|---|---|---|
+| Esse bicho tem 3 CORAÇÕES e sangue AZUL?! | YT | 27/11 21h52 | 1218 | 22 | 0 |
+| E se você caísse num BURACO NEGRO?! | YT | 27/11 14h49 | 1216 | 26 | 0 |
+| Um DRAGÃO de verdade conseguiria voar?! | YT | 26/11 21h51 | 1218 | 16 | 0 |
+| Você aguentaria 11 DIAS sem dormir?! | YT | 26/11 14h49 | 1218 | 28 | 1 |
+| Existe formiga ZUMBI de verdade?! | YT | 25/11 21h51 | 1264 | 29 | 0 |
+| Dom Pedro II trouxe CAMELOS pro sertão?! | YT | 18/11 | 1421 | 38 | 0 |
+| Polvo (reels) | IG | 27/11 | — | 49 | 0 |
+| Buraco negro (reels) | IG | 27/11 | — | 42 | 0 |
+| Titãs / Buraco (longos) | YT | 19–20/11 | 0 | 0 | 0 (ainda privados) |
+
+Nada publicado: não há Short independente na fila. Só restam prévias/recortes de longos (bloqueados até o longo ficar público) e os itens dos titãs (pausados pelo dono).
+- Todos os Shorts param em ~1.200 views, independente do tema (polvo, buraco negro, dragão, 11 dias): o teto é a distribuição inicial, não o assunto. Precisa subir a retenção dos primeiros segundos para sair dele.
+- O polvo (primeiro roteiro em forma de história) teve o melhor resultado no Instagram desta leva (49 likes): manter o formato história.
+- Prioridade: voltar a produzir 2 Shorts/dia; a fila vazia por 4 dias custa mais que qualquer ajuste fino.
