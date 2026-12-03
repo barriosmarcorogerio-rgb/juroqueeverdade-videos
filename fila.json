@@ -263,7 +263,8 @@
     "video_yt": "videos/2026-12-03-pisca-pisca-yt.mp4",
     "thumb": "videos/2026-12-03-pisca-pisca-thumb.jpg",
     "cover_ms": 267,
-    "publicado": false
+    "publicado": true,
+    "publicado_em": "2026-12-03T21:53Z"
   },
   {
     "data": "2026-12-03",
