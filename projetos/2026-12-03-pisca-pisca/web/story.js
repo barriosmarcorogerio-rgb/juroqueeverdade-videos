@@ -28,7 +28,7 @@ const AY = 5, WINC = [0, AY + 1.1, -2];                 // janelinha do sótão
 const TWIN = [0.05, AY + 0.05, -2.3];   // em cima de um caixote                          // Tonico atrás da janelinha (olhando pra fora)
 const ZX = 3, ZWIN = [ZX, 1.65, 10], ZPOS = [ZX + 0.35, 0, 11.1];
 const SX = 100, PAN = [200, 0, 0];
-const pc = (f0, f1) => [{ f: f0, pos: [PAN[0], 1.3, PAN[2] + 4.9], look: [PAN[0], 1.3, PAN[2]], fov: 50 }, { f: f1, pos: [PAN[0], 1.3, PAN[2] + 4.6], look: [PAN[0], 1.3, PAN[2]], fov: 50 }];
+const pc = (f0, f1) => [{ f: f0, pos: [PAN[0], 0.75, PAN[2] + 5.9], look: [PAN[0], 0.75, PAN[2]], fov: 50 }, { f: f1, pos: [PAN[0], 0.75, PAN[2] + 5.7], look: [PAN[0], 0.75, PAN[2]], fov: 50 }];
 const winCam = (f0, f1, d0 = 2.6, d1 = 2.2) => [{ f: f0, pos: [0.25, AY + 1.05, -2 + d0], look: [0, AY + 1.12, -2.3], fov: 38 }, { f: f1, pos: [0.15, AY + 1.08, -2 + d1], look: [0, AY + 1.12, -2.3], fov: 36 }];
 const CAMS = {
   abre: winCam(0, 15, 3.3, 3.0),
