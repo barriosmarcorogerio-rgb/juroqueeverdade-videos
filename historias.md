@@ -18,7 +18,7 @@ A8. 🖐️ Por que o dedo enruga na água? (é o sistema nervoso, não a água 
 A9. 🦈 O tubarão-da-groenlândia pode viver mais de 270 anos. ✅ PRODUZIDO 02/12
 A10. 🎮 E se a vida fosse um jogo de "batatinha frita 1-2-3" com sensores? (reação humana ~0,25 s; inspirado em série de jogos mortais, sem violência) ⚠️ conferir
 A11. 🧊 O homem que caiu de 10 km sem paraquedas e sobreviveu (Vesna Vulović, 1972 — recorde Guinness) ✅
-A12. 🌋 E se o Yellowstone explodisse? ✅ conferir cenários do USGS
+A12. ✅ PRODUZIDO 03/12 (fila) — 🌋 E se o Yellowstone explodisse? ✅ conferir cenários do USGS
 
 ### Reserva (histórias antigas — usar só se faltar curiosidade boa)
 1. ~~O dia em que choveu carne (Kentucky, 1876)~~ — ✅ USADA em 2026-11-17.
