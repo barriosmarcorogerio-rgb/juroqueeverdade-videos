@@ -139,3 +139,21 @@ Nada publicado: não há Short independente na fila. Só restam prévias/recorte
 - Todos os Shorts param em ~1.200 views, independente do tema (polvo, buraco negro, dragão, 11 dias): o teto é a distribuição inicial, não o assunto. Precisa subir a retenção dos primeiros segundos para sair dele.
 - O polvo (primeiro roteiro em forma de história) teve o melhor resultado no Instagram desta leva (49 likes): manter o formato história.
 - Prioridade: voltar a produzir 2 Shorts/dia; a fila vazia por 4 dias custa mais que qualquer ajuste fino.
+
+## 2026-12-03 — publicação + métricas (11h48 BRT)
+Publicado: **Dedo enrugado** ("Seu dedo enruga na água... e a culpa NÃO é da água!") — Make 36c53b56, SUCCESS. Longos (buraco, titãs, muralha) seguem privados → prévias/recortes ficam na fila.
+
+| Short | Views YT | Likes YT | Likes IG |
+|---|---|---|---|
+| Tubarão 400 anos (02/12) | 1127 (1 dia) | 31 | 37 |
+| Polvo | 1218 | 22 | 49 |
+| Buraco negro | 1216 | 26 | 42 |
+| Dragão | 1218 | 16 | 55 |
+| 11 dias | 1218 | 28 | 30 |
+| Formiga zumbi | 1264 | 29 | 42 |
+| Camelos | 1421 | 38 | 60 |
+
+Conclusões:
+1. O tubarão chegou a 1127 views em 1 dia e já tem a MAIOR taxa de likes dos bichos (2,8%) — história com personagem animal + número absurdo no gancho ("400 ANOS?!") funciona.
+2. O teto de ~1.200 views do YouTube continua para todos (inclusive os mais antigos): o alcance vem só do 1º empurrão; o que muda entre vídeos é like/engajamento, não views.
+3. No Instagram, Camelos (60) e Dragão (55) lideram: "E se"/pergunta direta + algo histórico-curioso brasileiro rende mais likes → manter A10/A11 e voltar a usar fatos do Brasil quando houver.

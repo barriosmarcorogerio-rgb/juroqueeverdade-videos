@@ -250,7 +250,8 @@
     "video_yt": "videos/2026-12-02-dedo-enrugado-yt.mp4",
     "thumb": "videos/2026-12-02-dedo-enrugado-thumb.jpg",
     "cover_ms": 733,
-    "publicado": false
+    "publicado": true,
+    "publicado_em": "2026-12-03T14:52Z"
   },
   {
     "data": "2026-12-03",
