@@ -17,7 +17,7 @@ export const LIGHTS = {
 };
 export const lightFor = (S, f) => ({ ...LIGHTS.day });
 const TP = [-1.0, 0.31, 1.3], GZ = -6, PAN = [200, 0, 0], CAR = [6.6, 0, 4.0];
-const pc = (f0, f1) => [{ f: f0, pos: [PAN[0], 1.3, PAN[2] + 4.9], look: [PAN[0], 1.3, PAN[2]], fov: 50 }, { f: f1, pos: [PAN[0], 1.3, PAN[2] + 4.6], look: [PAN[0], 1.3, PAN[2]], fov: 50 }];
+const pc = (f0, f1) => [{ f: f0, pos: [PAN[0], 0.75, PAN[2] + 5.9], look: [PAN[0], 0.75, PAN[2]], fov: 50 }, { f: f1, pos: [PAN[0], 0.75, PAN[2] + 5.7], look: [PAN[0], 0.75, PAN[2]], fov: 50 }];
 const CAMS = {
   abre: [{ f: 0, pos: [3.2, 1.3, 5.5], look: [0, 6.5, GZ], fov: 60 }, { f: 15, pos: [3.0, 1.3, 5.0], look: [0, 7, GZ], fov: 60 }],
   abre2: [{ f: 16, pos: [-0.8, 1.95, 3.4], look: [-1.0, 1.85, TP[2]], fov: 40 }, { f: 31, pos: [-0.8, 1.95, 3.2], look: [-1.0, 1.85, TP[2]], fov: 38 }],
