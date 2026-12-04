@@ -31,6 +31,7 @@ LEIA ANTES: `ESTILO.md` (roteiro, câmera, luz, legenda e APRENDIZADOS — obrig
 3. Marcar `publicado:true` + data/hora em `fila.json`, commit e push.
 4. **Métricas**: `curl -sS -m 120 -X POST https://hook.us2.make.com/eyu8l7uumr8uiv2yyp6lrjir03vhyn6e -H 'Content-Type: application/json' -d '{}'` devolve JSON com `youtube` (últimos 15 vídeos: snippet + statistics: views, likes, comentários) e `instagram` (últimos 15 posts: likes, comentários). Registrar uma tabela em `metricas.md` e 3 linhas de conclusão: que tipo de história/gancho rendeu mais → ajustar a ordem do backlog em `historias.md`.
 4b. **Capa de vídeo já publicado** (ex.: depois que o canal foi verificado por telefone): rodar o mesmo cenário com `canal:"thumb"`, `video_id`, `thumb_url`, `yt_snippet` (+ os campos obrigatórios `video_url`, `yt_url`, `title`, e `instagram:"nao"`). Erro 403 "permissions to ... set custom video thumbnails" = canal ainda não verificado em youtube.com/verify.
+- **Reel falhou com 'Maximum number of repeats exceeded' (04/12)**: o MP4 de 35 MB demorou demais no Instagram. Se o vídeo alta passar de ~25 MB, gerar `videos/<slug>-ig.mp4` (~2,2 Mbps, ~18 MB) e usar como `video_url`. Se o YouTube já saiu e só o Reel falhou: repetir só a rota `canal:"insta"` (com `thumb_url` obrigatório) — nunca o cenário inteiro.
 5. Se a fila estiver vazia: não publicar nada e registrar o motivo em `metricas.md`.
 
 ## Prévia (Short) de vídeo longo

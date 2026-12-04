@@ -289,6 +289,8 @@
     "video_yt": "videos/2026-12-04-batatinha-yt.mp4",
     "thumb": "videos/2026-12-04-batatinha-thumb.jpg",
     "cover_ms": 267,
-    "publicado": false
+    "publicado": true,
+    "publicado_em": "2026-12-04T21:51Z",
+    "nota": "YT ok na 1ª execução (bf244fb2); Reel falhou (35 MB) e saiu na 2ª pela rota insta com versão leve -ig.mp4 (d43b5784)"
   }
 ]
