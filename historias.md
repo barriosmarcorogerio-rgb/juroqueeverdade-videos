@@ -16,9 +16,10 @@ A6. ✅ PRODUZIDO 27/11 (fila) — 🦴 E se você caísse num buraco negro? ("e
 A7. 🧟 E se um apocalipse zumbi começasse hoje — quanto tempo a energia elétrica duraria? (usinas sem gente: horas a dias) ⚠️ conferir números
 A8. 🖐️ Por que o dedo enruga na água? (é o sistema nervoso, não a água entrando — melhora a pegada) ✅ PRODUZIDO 02/12
 A9. 🦈 O tubarão-da-groenlândia pode viver mais de 270 anos. ✅ PRODUZIDO 02/12
-A10. 🎮 E se a vida fosse um jogo de "batatinha frita 1-2-3" com sensores? (reação humana ~0,25 s; inspirado em série de jogos mortais, sem violência) ⚠️ conferir
+A10. ✅ PRODUZIDO 04/12 (fila) — 🎮 E se a vida fosse um jogo de "batatinha frita 1-2-3" com sensores? (reação humana ~0,25 s; inspirado em série de jogos mortais, sem violência) ⚠️ conferir
 A11. 🧊 O homem que caiu de 10 km sem paraquedas e sobreviveu (Vesna Vulović, 1972 — recorde Guinness) ✅
 A12. ✅ PRODUZIDO 03/12 (fila) — 🌋 E se o Yellowstone explodisse? ✅ conferir cenários do USGS
+A13. 🐻 O tardígrado foi pro espaço sem roupa e voltou vivo (FOTON-M3 2007; Beresheet 2019) — ROTEIRO PRONTO, falta voz (Gemini 403 em 04/12)
 
 ### Reserva (histórias antigas — usar só se faltar curiosidade boa)
 1. ~~O dia em que choveu carne (Kentucky, 1876)~~ — ✅ USADA em 2026-11-17.
