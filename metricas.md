@@ -157,3 +157,8 @@ Conclusões:
 1. O tubarão chegou a 1127 views em 1 dia e já tem a MAIOR taxa de likes dos bichos (2,8%) — história com personagem animal + número absurdo no gancho ("400 ANOS?!") funciona.
 2. O teto de ~1.200 views do YouTube continua para todos (inclusive os mais antigos): o alcance vem só do 1º empurrão; o que muda entre vídeos é like/engajamento, não views.
 3. No Instagram, Camelos (60) e Dragão (55) lideram: "E se"/pergunta direta + algo histórico-curioso brasileiro rende mais likes → manter A10/A11 e voltar a usar fatos do Brasil quando houver.
+
+## 2026-12-04 — produção: 2º vídeo bloqueado (voz)
+- A voz Gemini (chave escolhida pelo dono em /root/.config/gemini_key2) passou a responder **403: "The Gemini API free tier is not available for this project. Please set up billing..."** nos 3 modelos de TTS. Não é limite temporário: o projeto da chave perdeu o nível gratuito.
+- Resultado: o 1º vídeo do dia (batatinha frita 1-2-3, voz gerada antes) segue normal; o 2º (tardígrado no espaço, roteiro pronto em `projetos/2026-12-04-tardigrado/script.txt`, fatos conferidos) ficou sem narração.
+- Para destravar, o dono precisa: ativar cobrança no projeto da chave no Google AI Studio, OU informar outra chave/voz. Não troquei de chave por conta própria.
