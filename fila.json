@@ -276,7 +276,8 @@
     "video_yt": "videos/2026-12-03-yellowstone-yt.mp4",
     "thumb": "videos/2026-12-03-yellowstone-thumb.jpg",
     "cover_ms": 600,
-    "publicado": false
+    "publicado": true,
+    "publicado_em": "2026-12-04T14:50Z"
   },
   {
     "data": "2026-12-04",

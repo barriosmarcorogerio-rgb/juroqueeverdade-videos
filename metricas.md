@@ -162,3 +162,22 @@ Conclusões:
 - A voz Gemini (chave escolhida pelo dono em /root/.config/gemini_key2) passou a responder **403: "The Gemini API free tier is not available for this project. Please set up billing..."** nos 3 modelos de TTS. Não é limite temporário: o projeto da chave perdeu o nível gratuito.
 - Resultado: o 1º vídeo do dia (batatinha frita 1-2-3, voz gerada antes) segue normal; o 2º (tardígrado no espaço, roteiro pronto em `projetos/2026-12-04-tardigrado/script.txt`, fatos conferidos) ficou sem narração.
 - Para destravar, o dono precisa: ativar cobrança no projeto da chave no Google AI Studio, OU informar outra chave/voz. Não troquei de chave por conta própria.
+
+## 2026-12-04 — publicação + métricas (11h47 BRT)
+Publicado: **Yellowstone** ("E se o supervulcão do Yellowstone explodisse?!") — Make 719f6abc, SUCCESS. Longos seguem privados (0 views) → prévias/recortes continuam esperando.
+
+| Short | Views YT | Likes YT | Likes IG |
+|---|---|---|---|
+| Pisca-pisca SOS (03/12, <1 dia) | 1178 | 18 | **88** |
+| Dedo enrugado (03/12) | 1291 | 33 | 44 |
+| Tubarão 400 anos (02/12) | 1228 | 34 | 63 |
+| Polvo | 1220 | 22 | 49 |
+| Buraco negro | 1217 | 26 | 42 |
+| Dragão | 1218 | 16 | 55 |
+| 11 dias | 1220 | 28 | 30 |
+| Formiga zumbi | 1265 | 29 | 42 |
+
+Conclusões:
+1. **Pisca-pisca bateu o recorde do Instagram (88 likes em menos de 1 dia)** — tema de data comemorativa (Natal) + pergunta prática ("dá pra pedir socorro?") rende no Reels. Vale fazer mais 1–2 temas de Natal/fim de ano até 25/12.
+2. No YouTube o dedo enrugado (corpo humano + "a culpa NÃO é da...") passou o tubarão em views (1291) e tem a melhor taxa de like (2,6%) — o gancho que desmente um mito funciona.
+3. O teto de ~1.200–1.300 views continua; o que diferencia é like/engajamento. Prioridade no backlog: temas sazonais (Natal) e "mito desmentido" do corpo humano, antes de "E se" genéricos.

@@ -21,6 +21,9 @@ A11. 🧊 O homem que caiu de 10 km sem paraquedas e sobreviveu (Vesna Vulović,
 A12. ✅ PRODUZIDO 03/12 (fila) — 🌋 E se o Yellowstone explodisse? ✅ conferir cenários do USGS
 A13. 🐻 O tardígrado foi pro espaço sem roupa e voltou vivo (FOTON-M3 2007; Beresheet 2019) — ROTEIRO PRONTO, falta voz (Gemini 403 em 04/12)
 
+A14. 🎅 Natal: por que a rena tem nariz vermelho? (renas de verdade têm muitos vasinhos no focinho — nariz bem irrigado e quentinho) ⚠️ conferir — PRIORIDADE (sazonal, Insta)
+A15. 🦃 Mito do corpo: "comer manga com leite faz mal?" / "engolir chiclete fica 7 anos na barriga?" (mito desmentido) ⚠️ conferir — PRIORIDADE
+
 ### Reserva (histórias antigas — usar só se faltar curiosidade boa)
 1. ~~O dia em que choveu carne (Kentucky, 1876)~~ — ✅ USADA em 2026-11-17.
 2. ~~🇧🇷 Dom Pedro II importou 14 camelos~~ ✅ USADA 2026-11-18 — da Argélia para o Ceará (1859). Virada: se adaptaram bem e foram esquecidos. ✅
