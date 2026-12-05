@@ -181,3 +181,9 @@ Conclusões:
 1. **Pisca-pisca bateu o recorde do Instagram (88 likes em menos de 1 dia)** — tema de data comemorativa (Natal) + pergunta prática ("dá pra pedir socorro?") rende no Reels. Vale fazer mais 1–2 temas de Natal/fim de ano até 25/12.
 2. No YouTube o dedo enrugado (corpo humano + "a culpa NÃO é da...") passou o tubarão em views (1291) e tem a melhor taxa de like (2,6%) — o gancho que desmente um mito funciona.
 3. O teto de ~1.200–1.300 views continua; o que diferencia é like/engajamento. Prioridade no backlog: temas sazonais (Natal) e "mito desmentido" do corpo humano, antes de "E se" genéricos.
+
+## 2026-12-05 — produção NÃO feita (voz bloqueada)
+- Teste às 04h08 UTC: Gemini TTS continua com 403 "free tier is not available for this project" nos 3 modelos (chave do dono, /root/.config/gemini_key2).
+- Sem a voz do canal (Fenrir) não há como produzir os 2 Shorts. Nada foi trocado por conta própria (outra chave/outra voz exigem decisão do dono).
+- Fila: só restam itens de prévia/recorte de longos (esperando os longos ficarem públicos) → a partir da publicação de hoje (05/12) **não há Short independente para publicar**.
+- Para destravar: ativar cobrança no projeto da chave no Google AI Studio, ou o dono indicar outra chave/voz. Roteiro pronto aguardando: A13 tardígrado.
