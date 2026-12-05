@@ -187,3 +187,20 @@ Conclusões:
 - Sem a voz do canal (Fenrir) não há como produzir os 2 Shorts. Nada foi trocado por conta própria (outra chave/outra voz exigem decisão do dono).
 - Fila: só restam itens de prévia/recorte de longos (esperando os longos ficarem públicos) → a partir da publicação de hoje (05/12) **não há Short independente para publicar**.
 - Para destravar: ativar cobrança no projeto da chave no Google AI Studio, ou o dono indicar outra chave/voz. Roteiro pronto aguardando: A13 tardígrado.
+
+## 2026-12-05 — publicação + métricas (11h47 BRT): NADA publicado
+Motivo: fila só tem prévias/recortes de longos (`requer_longo`), e os longos (buraco-japão, titãs, muralha) seguem privados (0 views). Produção parada desde 04/12 por causa da voz Gemini (403 free tier).
+
+| Short | Views YT | Likes YT | Likes IG |
+|---|---|---|---|
+| Batatinha/robô (04/12, <1 dia) | 1159 | 14 | 28 |
+| Yellowstone (04/12) | 1149 | 30 | 43 |
+| Pisca-pisca SOS (03/12) | 1208 | 19 | **90** |
+| Dedo enrugado (03/12) | 1226 | 33 | 44 |
+| Tubarão 400 anos (02/12) | 1228 | 34 | 63 |
+| Polvo | 1220 | 22 | 49 |
+
+Conclusões:
+1. Batatinha teve a pior taxa de like (1,2% YT, 28 IG): "E se" com robô genérico não pegou — o público responde melhor a bicho real, corpo humano e Natal.
+2. Pisca-pisca segue líder absoluto no Instagram (90): tema de Natal confirmado → A14 (rena) primeiro quando a voz voltar.
+3. YouTube recontou views para baixo (dedo 1291→1226): o teto real é ~1.200; a meta passa a ser like/compartilhamento e Instagram, onde há variação.
