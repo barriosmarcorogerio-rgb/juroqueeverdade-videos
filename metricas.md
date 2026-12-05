@@ -204,3 +204,6 @@ Conclusões:
 1. Batatinha teve a pior taxa de like (1,2% YT, 28 IG): "E se" com robô genérico não pegou — o público responde melhor a bicho real, corpo humano e Natal.
 2. Pisca-pisca segue líder absoluto no Instagram (90): tema de Natal confirmado → A14 (rena) primeiro quando a voz voltar.
 3. YouTube recontou views para baixo (dedo 1291→1226): o teto real é ~1.200; a meta passa a ser like/compartilhamento e Instagram, onde há variação.
+
+## 2026-12-05 — publicação da noite: NADA publicado
+Só restam prévias de longos (requer_longo) e os longos seguem privados; sem Short novo (voz Gemini bloqueada desde 04/12).
