@@ -207,3 +207,6 @@ Conclusões:
 
 ## 2026-12-05 — publicação da noite: NADA publicado
 Só restam prévias de longos (requer_longo) e os longos seguem privados; sem Short novo (voz Gemini bloqueada desde 04/12).
+
+## 2026-12-06 — produção NÃO feita
+Gemini TTS segue 403 (free tier indisponível no projeto da chave) às 04h08 UTC. Aguardando decisão do dono (cobrança/outra chave/outra voz).
