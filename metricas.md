@@ -210,3 +210,20 @@ Só restam prévias de longos (requer_longo) e os longos seguem privados; sem Sh
 
 ## 2026-12-06 — produção NÃO feita
 Gemini TTS segue 403 (free tier indisponível no projeto da chave) às 04h08 UTC. Aguardando decisão do dono (cobrança/outra chave/outra voz).
+
+## 2026-12-06 — publicação + métricas (11h47 BRT): NADA publicado
+Motivo: fila só tem prévias/recortes de longos (privados, 0 views); produção parada (voz Gemini 403 desde 04/12).
+
+| Short | Views YT | Likes YT | Likes IG |
+|---|---|---|---|
+| Batatinha/robô | 1202 | 13 | 28 |
+| Yellowstone | 1215 | 32 | 43 |
+| Pisca-pisca SOS | 1211 | 19 | 90 |
+| Dedo enrugado | 1226 | 33 | 44 |
+| Tubarão 400 anos | 1228 | 34 | 63 |
+| Camelos (18/11) | 1422 | 38 | 60 |
+
+Conclusões:
+1. Todos os Shorts convergem para ~1.200 views em 2 dias e param — sem vídeo novo, o canal não cresce; a parada de produção é o maior risco agora.
+2. Yellowstone recuperou (32 likes YT, 2,6%): vulcão/catástrofe com mecanismo visual funciona no YouTube; robô genérico (batatinha) continua o pior.
+3. Camelos (Brasil + história curiosa) segue o mais visto do canal (1422): manter 1 tema brasileiro por semana quando a produção voltar.
