@@ -138,3 +138,11 @@ VERTICAL 1080x1920 (o YouTube recomenda 9:16 para Shorts; horizontal é substitu
 - **Ação dita = ação mostrada, do jeito certo**: "enfia o braço lá dentro" → o braço entra NA fenda (não atravessa a pedra); "passa pelo buraco" → o corpo escoa para dentro do buraco e sai do outro lado (não só encolhe).
 - **Ameaça perto**: predador/perigo grande e próximo do herói na tela; longe e pequeno não assusta.
 - **Corte no último fato forte**: nada de cena extra só para fechar (o trecho do Tonico na praia tirava retenção).
+
+## Aprendizados da semana 30/11–06/12 (métricas + revisões)
+- **Tema sazonal ganha no Instagram**: pisca-pisca de Natal (SOS) = 90 likes, recorde do Reels. Até 25/12, 1 tema de Natal a cada 2 dias.
+- **"Mito desmentido" e bicho real com número absurdo ganham no YouTube** (dedo enrugado, tubarão 400 anos: ~2,7% de like). "E se" com robô/objeto genérico (batatinha) foi o pior (1,1%).
+- **Todos os Shorts param em ~1.200 views em 2 dias**: o alcance vem de publicar sempre; dia sem vídeo = canal parado.
+- **Painel explicativo NÃO pode ficar atrás da legenda**: o painel fica entre 7% e 61% da altura (câmera `pc` em y 0,75, distância 5,7–5,9); a legenda mora em 70–80%. Selo não repete o título do painel.
+- **Ameaça grande e perto também vale para máquinas**: robô de 18 m na tela, câmera baixa atrás do personagem.
+- **Janela/porta com vão de verdade** (ShapeGeometry com furo) permite filmar de dentro e de fora; personagem atrás de janela precisa subir (caixote) para o rosto aparecer.

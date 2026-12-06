@@ -24,6 +24,18 @@ A13. 🐻 O tardígrado foi pro espaço sem roupa e voltou vivo (FOTON-M3 2007; 
 A14. 🎅 Natal: por que a rena tem nariz vermelho? (renas de verdade têm muitos vasinhos no focinho — nariz bem irrigado e quentinho) ⚠️ conferir — PRIORIDADE (sazonal, Insta)
 A15. 🦃 Mito do corpo: "comer manga com leite faz mal?" / "engolir chiclete fica 7 anos na barriga?" (mito desmentido) ⚠️ conferir — PRIORIDADE
 
+## Backlog novo (06/12, ordenado pelas métricas: Natal > mito do corpo > bicho com número absurdo > Brasil)
+B1. 🦌 O nariz da rena é vermelho DE VERDADE: estudo do BMJ (2012) achou ~25–33% mais vasinhos no focinho do que no nariz humano — esquenta e protege do frio ✅
+B2. 🎄 Por que a árvore de Natal é um pinheiro? (árvore que fica verde no inverno; tradição alemã) ⚠️ conferir datas
+B3. 🍬 Engolir chiclete fica 7 anos na barriga? MITO: a goma não é digerida, mas sai em poucos dias ⚠️ conferir fonte médica
+B4. 🐻 Tardígrado no espaço (FOTON-M3 2007, 10 dias no vácuo; Beresheet 2019) — ROTEIRO PRONTO (projetos/2026-12-04-tardigrado) ✅
+B5. 🦒 A girafa dorme só ~30 min por dia, em cochilos de minutos ⚠️ conferir
+B6. 🐙 O polvo "prova" com os braços — já usado; trocar por: o axolote regenera a perna inteira ⚠️ conferir
+B7. 🇧🇷 O Brasil tem uma ilha só de cobras (Ilha da Queimada Grande, SP, jararaca-ilhoa; visita proibida) ⚠️ conferir números
+B8. 🧠 Estalar os dedos dá artrite? MITO (médico estalou só uma mão por 60 anos — prêmio Ig Nobel 2009) ⚠️ conferir
+B9. 🎅 Papai Noel de vermelho foi invenção da Coca-Cola? MITO (já aparecia de vermelho antes de 1931) ⚠️ conferir
+B10. 🌍 Se a Terra parasse de girar por 1 segundo (tudo voaria a ~1.600 km/h no equador) ⚠️ conferir
+
 ### Reserva (histórias antigas — usar só se faltar curiosidade boa)
 1. ~~O dia em que choveu carne (Kentucky, 1876)~~ — ✅ USADA em 2026-11-17.
 2. ~~🇧🇷 Dom Pedro II importou 14 camelos~~ ✅ USADA 2026-11-18 — da Argélia para o Ceará (1859). Virada: se adaptaram bem e foram esquecidos. ✅

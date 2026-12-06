@@ -1,5 +1,12 @@
 # Métricas e aprendizados de audiência
 
+> ## RESUMO DA SEMANA 30/11–06/12
+> - Publicados 6 Shorts: tubarão-da-Groenlândia, dedo enrugado, pisca-pisca SOS, Yellowstone, batatinha/robô (+ polvo no fim da semana anterior). Todos ~1.150–1.300 views no YouTube; o diferencial está nos likes.
+> - **Melhor**: pisca-pisca (Natal) = 90 likes no Instagram (recorde); dedo enrugado e tubarão = melhores taxas de like no YouTube (~2,7%). **Pior**: batatinha/robô (1,1%).
+> - **Problemas**: (1) voz Gemini bloqueada desde 04/12 (403, projeto sem nível gratuito) → produção parada; precisa de decisão do dono. (2) Reel de 35 MB falhou → criada versão `-ig.mp4`. (3) legenda cobria painéis → câmera dos painéis subiu (refeito em 2 vídeos).
+> - **Processo**: `template/` atualizado com o motor atual e `template/cadeia.sh` (render+finalização num comando, com pasta `out/` e versão IG automática). Testado com prévia de 2 quadros.
+> - **Próximas 3 histórias**: B1 rena do nariz vermelho (Natal), B4 tardígrado (roteiro pronto), B3 mito do chiclete.
+
 ## 2026-11-17 (leitura logo após publicar "Choveu carne do céu")
 | Data | Plataforma | Título | Views | Likes | Coment. |
 |---|---|---|---|---|---|

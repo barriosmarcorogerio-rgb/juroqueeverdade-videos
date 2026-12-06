@@ -66,3 +66,8 @@ Para cada longo pronto em `projetos/entrega/`, além da prévia: `bash projetos/
 - O contêiner é desligado quando a sessão fica ociosa; o render para e só volta na próxima vigia (perdemos ~5 h assim em 19/11).
 - Enquanto houver render longo: manter um laço em segundo plano no harness de 30 min (pedido do dono) e religá-lo assim que ele terminar, até sair o MP4.
 - Os scripts madrugada* não refazem o áudio se mix_raw.wav existe e voltam direto em 4 blocos de render (RESUME=1 pula quadros prontos).
+
+## Correções do processo (06/12)
+- Render longo: usar `template/cadeia.sh` (cria `out/`, render em 4 blocos, legenda, MP4, YT < 5 MB, versão `-ig.mp4` se passar de 25 MB, thumb). Rodar com `nohup … &` e esperar com um laço em segundo plano. NUNCA editar o script enquanto ele roda (o bash lê o arquivo aos pedaços).
+- Conferir a folha final ANTES de pôr na fila: legenda cobrindo texto de painel = refazer só os quadros do painel (apagar `frames/` e `frames_cap/` desses quadros e `RESUME=1`).
+- Voz: se o Gemini responder 403 "free tier is not available", parar a produção, registrar em `metricas.md` e pedir decisão ao dono (cobrança/outra chave/outra voz). Não trocar de chave sozinho.

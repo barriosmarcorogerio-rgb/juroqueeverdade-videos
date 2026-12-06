@@ -1,7 +1,7 @@
-"""Stems for "O cheiro do pão": music.wav + sfx.wav (no mixing here; mix.py does the level lock)."""
+"""Stems for "O polvo tem 3 corações": music.wav + sfx.wav (no mixing here; mix.py does the level lock)."""
 import numpy as np, subprocess, wave
 SR = 48000
-DUR = 301 / 30
+DUR = 1922 / 30
 N = int(DUR * SR)
 rng = np.random.default_rng(7)
 def load_voice():
@@ -55,31 +55,25 @@ def drum(kind):
     return hp_fast(s.astype(np.float32), 300)
 
 
-# ---------------- music: light village jig (C major), stops on "Pronto." ----------------
+# ---------------- music: aquático brincalhão (Fá maior, marimba + baixo), pausa curta antes do Tonico na praia ----------------
 music = np.zeros(N, np.float32)
-BPM = 116; beat = 60 / BPM
-prog = [(48, [60, 64, 67]), (53, [57, 60, 65]), (55, [59, 62, 67]), (48, [60, 64, 67])]  # C F G C
-mel = [72, 74, 76, 72, 77, 76, 74, 71, 72, 76, 79, 77, 76, 74, 72, 67]
-MUSIC_END = 6.55
-bar = 0; tt = 0.0; k = 0
-while tt < MUSIC_END:
-    root, ch = prog[bar % 4]
-    place(music, brass([midi(m) for m in ch], beat * 4 * 0.98), tt, 0.05)
-    for b in range(4):
-        tb = tt + b * beat
-        if tb >= MUSIC_END: break
-        place(music, drum("kick" if b % 2 == 0 else "snare"), tb, 0.45 if b % 2 == 0 else 0.22)
-        place(music, pluck(midi(root - 12 + (7 if b % 2 else 0)), 0.32, 0.45), tb, 0.35)
-        for h in range(2):
-            th = tb + h * beat / 2
-            if th < MUSIC_END: place(music, pluck(midi(mel[k % len(mel)]), 0.2, 0.7), th, 0.16); k += 1
-    bar += 1; tt += beat * 4
-i0 = int((MUSIC_END - 0.06) * SR); music[i0:] *= np.linspace(1, 0, N - i0) ** 10
-dn = int((DUR - MUSIC_END) * SR); td = np.arange(dn) / SR
-drone = (np.sin(2 * np.pi * 65.4 * td) + 0.5 * np.sin(2 * np.pi * 98 * td)) * np.minimum(1, td / 0.8)
-place(music, lp_fast(drone.astype(np.float32), 500), MUSIC_END, 0.06)
-# tiny comic button after the last word
-for j, m in enumerate([67, 72]): place(music, pluck(midi(m), 0.3, 0.7), 9.45 + j * 0.16, 0.3)
+BPM = 108; beat = 60 / BPM
+prog = [(41, [53, 57, 60]), (46, [58, 62, 65]), (48, [60, 64, 67]), (41, [53, 57, 60])]
+mel = [72, 0, 77, 76, 72, 0, 69, 72, 74, 0, 72, 70, 69, 0, 67, 0]
+def section(t0, t1, gain=1.0):
+    tt = t0; bar = 0; k = 0
+    while tt < t1:
+        root, ch = prog[bar % 4]
+        for b in range(4):
+            tb = tt + b * beat
+            if tb >= t1: break
+            place(music, pluck(midi(root - 12), 0.4, 0.3), tb, 0.34 * gain)
+            if b % 2 == 1: place(music, drum("snare"), tb, 0.1 * gain)
+            for h in range(2):
+                th = tb + h * beat / 2; m = mel[k % len(mel)]; k += 1
+                if th < t1 and m: place(music, pluck(midi(m), 0.3, 0.95), th, 0.13 * gain); place(music, pluck(midi(ch[(k) % 3] + 12), 0.2, 0.9), th, 0.05 * gain)
+        bar += 1; tt += beat * 4
+section(0.0, 16.1); section(16.3, 19.3, 0.5); section(19.4, 26.2, 1.0); section(26.4, 37.9, 0.8); section(38.1, DUR, 0.9)
 # ---------------- sfx ----------------
 sfx = np.zeros(N, np.float32)
 def noise(d): return rng.standard_normal(int(d * SR)).astype(np.float32)
@@ -170,11 +164,35 @@ def laugh(d=1.2):
     return (lp_fast(hp_fast(noise(d), 300), 1600) * lp_fast(env_, 40) * 1.5).astype(np.float32)
 
 F = lambda f: f / 30
-place(sfx, whoosh(1.6), F(52), 0.45)
-place(sfx, splash(0.7), F(118), 0.9); place(sfx, thunk(120, 0.25), F(118), 0.6)
-place(sfx, whoosh(0.35), F(147), 0.35)
-place(sfx, sting(), F(197), 0.6)
-place(sfx, whoosh(0.9), F(258), 0.5); place(sfx, thunk(75, 0.4), F(272), 1.0); place(sfx, crunch(), F(272), 0.7)
+def flap(d):
+    n = int(d * SR); t = np.arange(n) / SR
+    return (lp_fast(noise(d), 700) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 5 * t))) * np.sin(np.pi * t / d)).astype(np.float32)
+def stretchS(d=1.2, f0=300, f1=80):
+    n = int(d * SR); t = np.arange(n) / SR; f = f0 + (f1 - f0) * t / d
+    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.minimum(1, t / 0.05) * np.exp(-t * 0.8) * 0.6).astype(np.float32)
+def boing(d=0.5): return stretchS(d, 180, 520)
+def blub(d=0.35):
+    n = int(d * SR); t = np.arange(n) / SR; f = 300 + 500 * t / d
+    return (np.sin(2 * np.pi * np.cumsum(f) / SR) * np.exp(-t * 12) * 0.6).astype(np.float32)
+def beat2(): return thunk(70, 0.25)
+def clickS(): return hp_fast(noise(0.03), 2500) * np.exp(-np.arange(int(0.03 * SR)) / SR * 120)
+def beep(d, f0=700):
+    t = np.arange(int(d * SR)) / SR; x = np.sin(2 * np.pi * f0 * t).astype(np.float32); e = np.minimum(1, np.minimum(t / 0.008, (d - t) / 0.01)); return x * e.astype(np.float32)
+def beepR(d, f0=880):
+    t = np.arange(int(d * SR)) / SR; return (np.sin(2 * np.pi * f0 * t) * np.minimum(1, (d - t) / 0.02)).astype(np.float32)
+for k in range(0, 16, 4): place(sfx, beepR(0.05, 1200), F(k), 0.15)
+place(sfx, beepR(0.25, 660), F(16), 0.3); place(sfx, sting(), F(115), 0.35)
+place(sfx, beepR(0.3, 900), F(257), 0.35); place(sfx, creak(0.6, 150), F(323), 0.35)
+for k in range(457, 540, 6): place(sfx, thunk(130, 0.1), F(k), 0.3)
+place(sfx, creak(0.5, 120), F(484), 0.4); place(sfx, beepR(0.2, 1000), F(498), 0.4); place(sfx, scrape(0.7), F(545), 0.45)
+place(sfx, ting(), F(613), 0.4); place(sfx, ting(), F(767), 0.35)
+place(sfx, whoosh(0.4), F(780), 0.4); place(sfx, splash(0.8), F(800), 0.6)
+for k in range(886, 948, 12): place(sfx, thunk(160, 0.06), F(k), 0.15)
+place(sfx, creak(0.5, 120), F(980), 0.4); place(sfx, beepR(0.4, 1000), F(1018), 0.4); place(sfx, sting(), F(1049), 0.35)
+place(sfx, ting(), F(1250), 0.35); place(sfx, boing(0.4), F(1374), 0.2); place(sfx, thunk(70, 0.2), F(1538), 0.35); place(sfx, thunk(70, 0.2), F(1556), 0.35)
+for k in range(1650, 1714, 10): place(sfx, beepR(0.06, 1400), F(k), 0.2)
+place(sfx, beepR(0.4, 700), F(1693), 0.35); place(sfx, whoosh(0.4), F(1712), 0.4); place(sfx, splash(0.8), F(1728), 0.6)
+for k in range(1860, 1922, 4): place(sfx, beepR(0.05, 1200), F(k), 0.12)
 def wav(name, x):
     pcm = (np.clip(x, -1, 1) * 32767).astype(np.int16)
     with wave.open(name, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes(pcm.tobytes())
