@@ -234,3 +234,7 @@ Conclusões:
 1. Todos os Shorts convergem para ~1.200 views em 2 dias e param — sem vídeo novo, o canal não cresce; a parada de produção é o maior risco agora.
 2. Yellowstone recuperou (32 likes YT, 2,6%): vulcão/catástrofe com mecanismo visual funciona no YouTube; robô genérico (batatinha) continua o pior.
 3. Camelos (Brasil + história curiosa) segue o mais visto do canal (1422): manter 1 tema brasileiro por semana quando a produção voltar.
+
+## 2026-12-06 noite / 2026-12-07 madrugada
+- Publicação da noite (06/12): nada publicado — só prévias de longos privados.
+- Produção 07/12: Gemini TTS segue 403 (free tier) → nenhum Short produzido. 4º dia parado; aguardando decisão do dono.
