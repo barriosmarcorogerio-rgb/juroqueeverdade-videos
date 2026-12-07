@@ -238,3 +238,19 @@ Conclusões:
 ## 2026-12-06 noite / 2026-12-07 madrugada
 - Publicação da noite (06/12): nada publicado — só prévias de longos privados.
 - Produção 07/12: Gemini TTS segue 403 (free tier) → nenhum Short produzido. 4º dia parado; aguardando decisão do dono.
+
+## 2026-12-07 — publicação + métricas (11h47 BRT): NADA publicado
+Motivo: fila só com prévias/recortes de longos privados; produção parada há 4 dias (voz Gemini 403).
+
+| Short | Views YT | Likes YT | Likes IG |
+|---|---|---|---|
+| Batatinha/robô | 1204 | 13 | 28 |
+| Yellowstone | 1221 | 32 | 43 |
+| Pisca-pisca SOS | 1212 | 19 | 90 |
+| Dedo enrugado | 1226 | 33 | 44 |
+| Tubarão 400 anos | 1228 | 34 | 63 |
+
+Conclusões:
+1. Números praticamente congelados desde 05/12 (+0–20 views): sem Short novo, nada se move — o algoritmo só empurra vídeo novo.
+2. Ranking estável: tubarão/dedo/Yellowstone no YouTube (likes), pisca-pisca no Instagram.
+3. Prioridade única: destravar a voz (decisão do dono) e voltar com B1 rena (Natal) + B4 tardígrado.
