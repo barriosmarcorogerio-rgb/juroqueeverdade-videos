@@ -254,3 +254,5 @@ Conclusões:
 1. Números praticamente congelados desde 05/12 (+0–20 views): sem Short novo, nada se move — o algoritmo só empurra vídeo novo.
 2. Ranking estável: tubarão/dedo/Yellowstone no YouTube (likes), pisca-pisca no Instagram.
 3. Prioridade única: destravar a voz (decisão do dono) e voltar com B1 rena (Natal) + B4 tardígrado.
+
+## 2026-12-07 — publicação da noite: nada publicado (só prévias de longos privados; produção parada pela voz).
