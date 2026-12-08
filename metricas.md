@@ -256,3 +256,6 @@ Conclusões:
 3. Prioridade única: destravar a voz (decisão do dono) e voltar com B1 rena (Natal) + B4 tardígrado.
 
 ## 2026-12-07 — publicação da noite: nada publicado (só prévias de longos privados; produção parada pela voz).
+
+## 2026-12-08 — produção NÃO feita
+Gemini TTS segue 403 (free tier) às 04h08 UTC. 5º dia sem Short novo; aguardando decisão do dono.
