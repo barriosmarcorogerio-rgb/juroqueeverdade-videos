@@ -265,3 +265,5 @@ Gemini TTS segue 403 (free tier) às 04h08 UTC. 5º dia sem Short novo; aguardan
 - Produção 09/12: Gemini TTS segue 403 (free tier) → nenhum Short. 6º dia sem vídeo novo.
 - Métricas 09/12: todos parados (tubarão 1228, dedo 1227, Yellowstone 1221, pisca 1217, batatinha 1204 views; IG pisca 90). Nada se move sem vídeo novo.
 - Conclusões: (1) o canal está estagnado pela falta de produção; (2) ranking estável (dedo/tubarão/Yellowstone no YT, pisca no IG); (3) a única ação útil é destravar a voz — decisão do dono.
+
+## 2026-12-09 — publicação da noite: nada publicado (só prévias de longos privados; produção parada pela voz).
