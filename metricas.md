@@ -270,3 +270,20 @@ Gemini TTS segue 403 (free tier) às 04h08 UTC. 5º dia sem Short novo; aguardan
 
 ## 2026-12-10 — produção NÃO feita
 Gemini TTS segue 403 (free tier) às 04h07 UTC. 7º dia sem Short novo; aguardando decisão do dono.
+
+## 2026-12-10 — publicação + métricas (11h47 BRT): NADA publicado
+Fila só com prévias/recortes de longos privados; produção parada há 7 dias (voz Gemini 403).
+
+| Short | Views YT | Likes YT | Likes IG |
+|---|---|---|---|
+| Batatinha/robô | 1204 | 13 | 28 |
+| Yellowstone | 1222 | 32 | 43 |
+| Pisca-pisca SOS | 1217 | 19 | 90 |
+| Dedo enrugado | 1227 | 33 | 44 |
+| Tubarão 400 anos | 1228 | 34 | 63 |
+| Camelos | 1423 | 38 | 60 |
+
+Conclusões:
+1. Números congelados há 5 dias (variação ≤ 5 views): o canal só cresce com vídeo novo.
+2. Ranking inalterado; Camelos (Brasil) segue o mais visto, pisca-pisca (Natal) o mais curtido no IG.
+3. Faltam 15 dias para o Natal: cada dia parado perde a janela dos temas sazonais (B1 rena, B9 Papai Noel). Decisão sobre a voz é urgente.
