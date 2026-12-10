@@ -267,3 +267,6 @@ Gemini TTS segue 403 (free tier) às 04h08 UTC. 5º dia sem Short novo; aguardan
 - Conclusões: (1) o canal está estagnado pela falta de produção; (2) ranking estável (dedo/tubarão/Yellowstone no YT, pisca no IG); (3) a única ação útil é destravar a voz — decisão do dono.
 
 ## 2026-12-09 — publicação da noite: nada publicado (só prévias de longos privados; produção parada pela voz).
+
+## 2026-12-10 — produção NÃO feita
+Gemini TTS segue 403 (free tier) às 04h07 UTC. 7º dia sem Short novo; aguardando decisão do dono.
