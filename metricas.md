@@ -287,3 +287,5 @@ Conclusões:
 1. Números congelados há 5 dias (variação ≤ 5 views): o canal só cresce com vídeo novo.
 2. Ranking inalterado; Camelos (Brasil) segue o mais visto, pisca-pisca (Natal) o mais curtido no IG.
 3. Faltam 15 dias para o Natal: cada dia parado perde a janela dos temas sazonais (B1 rena, B9 Papai Noel). Decisão sobre a voz é urgente.
+
+## 2026-12-10 — publicação da noite: nada publicado (só prévias de longos privados; produção parada pela voz).
