@@ -289,3 +289,6 @@ Conclusões:
 3. Faltam 15 dias para o Natal: cada dia parado perde a janela dos temas sazonais (B1 rena, B9 Papai Noel). Decisão sobre a voz é urgente.
 
 ## 2026-12-10 — publicação da noite: nada publicado (só prévias de longos privados; produção parada pela voz).
+
+## 2026-12-11 — produção NÃO feita
+Gemini TTS segue 403 (free tier) às 04h09 UTC. 8º dia sem Short novo; aguardando decisão do dono.
