@@ -297,3 +297,5 @@ Gemini TTS segue 403 (free tier) às 04h09 UTC. 8º dia sem Short novo; aguardan
 Fila só com prévias/recortes de longos privados; produção parada há 8 dias (voz Gemini 403).
 Métricas iguais a 10/12 (±1 view): batatinha 1204/13, Yellowstone 1222/32, pisca 1218/19 (IG 90), dedo 1227/33, tubarão 1228/34.
 Conclusões: (1) canal totalmente parado sem vídeo novo; (2) ranking inalterado; (3) janela de Natal encurtando (14 dias) — decisão sobre a voz é a única ação que muda algo.
+
+## 2026-12-11 — publicação da noite: nada publicado (só prévias de longos privados; produção parada pela voz).
