@@ -299,3 +299,10 @@ Métricas iguais a 10/12 (±1 view): batatinha 1204/13, Yellowstone 1222/32, pis
 Conclusões: (1) canal totalmente parado sem vídeo novo; (2) ranking inalterado; (3) janela de Natal encurtando (14 dias) — decisão sobre a voz é a única ação que muda algo.
 
 ## 2026-12-11 — publicação da noite: nada publicado (só prévias de longos privados; produção parada pela voz).
+
+## 2026-12-12 a 2026-12-16 — 14 tarefas atendidas juntas (sessão ficou parada; atendidas em 16/12 14h47 UTC)
+- **Publicações (12–16/12, 9 rodadas): nada publicado** — fila só tem prévias/recortes de longos (ainda privados, 0 views).
+- **Produção (13–16/12, 4 rodadas): nada produzido** — Gemini TTS segue 403 "free tier not available" (teste em 16/12). 13º dia sem Short novo.
+- **Melhoria semanal (13/12): não executada** além deste registro — sem vídeo novo não há dado novo; backlog B1–B10 e template de 06/12 seguem válidos.
+- Métricas 16/12: batatinha 1205/13, Yellowstone 1222/32, pisca 1221/19 (IG 90), dedo 1227/33, tubarão 1228/34 — congelados desde 05/12.
+- Conclusão: o canal está parado há quase 2 semanas e a janela de Natal (9 dias) está acabando. Sem decisão do dono sobre a voz (cobrança na chave Gemini / outra chave / outra voz), as tarefas agendadas só conseguem registrar a parada.
