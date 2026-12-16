@@ -306,3 +306,5 @@ Conclusões: (1) canal totalmente parado sem vídeo novo; (2) ranking inalterado
 - **Melhoria semanal (13/12): não executada** além deste registro — sem vídeo novo não há dado novo; backlog B1–B10 e template de 06/12 seguem válidos.
 - Métricas 16/12: batatinha 1205/13, Yellowstone 1222/32, pisca 1221/19 (IG 90), dedo 1227/33, tubarão 1228/34 — congelados desde 05/12.
 - Conclusão: o canal está parado há quase 2 semanas e a janela de Natal (9 dias) está acabando. Sem decisão do dono sobre a voz (cobrança na chave Gemini / outra chave / outra voz), as tarefas agendadas só conseguem registrar a parada.
+
+## 2026-12-16 — publicação da noite: nada publicado (só prévias de longos privados; produção parada pela voz).
